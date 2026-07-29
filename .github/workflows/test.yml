@@ -15,7 +15,7 @@ jobs:
         runner: [macos-15, macos-15-intel]
     runs-on: ${{ matrix.runner }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: brew tap-new probees1492/flick
       - run: cp Formula/flick.rb "$(brew --repo probees1492/flick)/Formula/flick.rb"
       - run: brew install probees1492/flick/flick
