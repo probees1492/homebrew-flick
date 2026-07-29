@@ -16,6 +16,8 @@ jobs:
     runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v4
-      - run: brew install --formula ./Formula/flick.rb
-      - run: brew test flick
+      - run: brew tap-new probees1492/flick
+      - run: cp Formula/flick.rb "$(brew --repo probees1492/flick)/Formula/flick.rb"
+      - run: brew install probees1492/flick/flick
+      - run: brew test probees1492/flick/flick
       - run: flick --version
