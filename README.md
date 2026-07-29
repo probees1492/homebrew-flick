@@ -2,6 +2,9 @@
 
 Homebrew tap for [Flick CLI](https://flick.gdlabs.xyz/cli).
 
+The stable CLI is Developer ID-signed and Apple-notarized for Apple Silicon
+and Intel Macs running macOS 12 or later.
+
 ```bash
 brew install probees1492/flick/flick
 ```
