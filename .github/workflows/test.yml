@@ -8,6 +8,8 @@ on:
 permissions:
   contents: read
 
+# NOTE: This workflow will fail until the first wellnote-named CLI release is
+# published and the formula's placeholder sha256 values are replaced.
 jobs:
   install:
     strategy:
@@ -16,8 +18,8 @@ jobs:
     runs-on: ${{ matrix.runner }}
     steps:
       - uses: actions/checkout@v7
-      - run: brew tap-new probees1492/flick
-      - run: cp Formula/flick.rb "$(brew --repo probees1492/flick)/Formula/flick.rb"
-      - run: brew install probees1492/flick/flick
-      - run: brew test probees1492/flick/flick
-      - run: flick --version
+      - run: brew tap-new probees1492/wellnote
+      - run: cp Formula/wellnote.rb "$(brew --repo probees1492/wellnote)/Formula/wellnote.rb"
+      - run: brew install probees1492/wellnote/wellnote
+      - run: brew test probees1492/wellnote/wellnote
+      - run: wellnote --version

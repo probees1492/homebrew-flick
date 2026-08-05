@@ -1,25 +1,29 @@
-# Homebrew Flick
+# Homebrew Wellnote
 
-Homebrew tap for [Flick CLI](https://flick.gdlabs.xyz/cli).
+Homebrew tap for [Wellnote CLI](https://www.wellnote.io/cli).
 
 The stable CLI is Developer ID-signed and Apple-notarized for Apple Silicon
 and Intel Macs running macOS 12 or later.
 
+> **Note:** This tap is not installable yet. The formula points at the first
+> wellnote-named release of the renamed `wellnote_cli` repository, which has
+> not been published. The sha256 values are placeholders until then.
+
 ```bash
-brew install probees1492/flick/flick
+brew install probees1492/wellnote/wellnote
 ```
 
 Then:
 
 ```bash
-flick help
-flick doctor
-flick connect ABC234
+wellnote help
+wellnote doctor
+wellnote connect ABC234
 ```
 
 Upgrade future releases with:
 
 ```bash
 brew update
-brew upgrade flick
+brew upgrade wellnote
 ```
